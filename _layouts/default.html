@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'es' }}">
+<head>
+  {% include head.html %}
+</head>
+
+<body>
+
+  {% include custom-nav.html %}
+
+  <main class="page-content" aria-label="Content">
+    <div class="wrapper">
+      {{ content }}
+    </div>
+  </main>
+
+  {% include footer.html %}
+
+  <!-- BOTON FLOTANTE DE WHATSAPP -->
+  <a
+    href="https://wa.me/51974293013?text=Hola%2C%20quiero%20hacer%20una%20consulta%20sobre%20sus%20productos."
+    class="boton-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp">
+    <span>WhatsApp</span>
+    <strong>✆</strong>
+  </a>
+
+</body>
+</html>
