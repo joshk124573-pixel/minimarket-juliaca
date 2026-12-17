@@ -3,20 +3,49 @@ layout: default
 title: Inicio
 ---
 
-<section class="hero" id="inicio">
-  <p class="hero-etiqueta">¡Bienvenido a nuestra tienda!</p>
-  <h1>🛒 MINIMARKET JULIACA</h1>
-  <h2>Todo lo que necesitas, cerca de ti.</h2>
-  <p>
-    Encuentra bebidas, abarrotes, lácteos y snacks
-    a buenos precios y con una atención amable.
-  </p>
-  <a class="boton-verde" href="#productos">Ver nuestros productos</a>
+<!-- =================================
+     BANNER PRINCIPAL
+================================= -->
+
+<section class="banner-principal" id="inicio">
+
+  <div class="banner-contenido">
+
+    <p class="banner-etiqueta">
+      🛒 ¡Bienvenido a MINIMARKET JULIACA!
+    </p>
+
+    <h1>
+      Todo lo que necesitas
+      <span>cerca de ti</span>
+    </h1>
+
+    <p>
+      Encuentra bebidas, abarrotes, lácteos y snacks
+      a buenos precios y con una atención amable.
+      ¡Calidad y variedad para tu hogar!
+    </p>
+
+    <a class="boton-banner" href="{{ '/catalogo/' | relative_url }}">
+      Ver nuestro catálogo
+    </a>
+
+  </div>
+
 </section>
 
+
+<!-- =================================
+     CATEGORÍAS DE PRODUCTOS
+================================= -->
+
 <section class="seccion-productos" id="productos">
+
   <h2>🏪 Nuestros productos</h2>
-  <p class="subtitulo">Encuentra todo para tu hogar en un solo lugar.</p>
+
+  <p class="subtitulo">
+    Encuentra todo para tu hogar en un solo lugar.
+  </p>
 
   <div class="productos-grid">
 
@@ -45,9 +74,16 @@ title: Inicio
     </article>
 
   </div>
+
 </section>
 
+
+<!-- =================================
+     BENEFICIOS
+================================= -->
+
 <section class="seccion-beneficios" id="beneficios">
+
   <h2>⭐ ¿Por qué elegirnos?</h2>
 
   <div class="beneficios-grid">
@@ -56,12 +92,19 @@ title: Inicio
     <div>💰 Precios accesibles</div>
     <div>🏠 Variedad para tu hogar</div>
   </div>
+
 </section>
 
 
+<!-- =================================
+     OFERTAS Y PROMOCIONES
+================================= -->
+
 <section class="seccion-ofertas" id="ofertas">
 
-  <p class="oferta-etiqueta">🎉 ¡Promociones especiales!</p>
+  <p class="oferta-etiqueta">
+    🎉 ¡Promociones especiales!
+  </p>
 
   <h2>Ofertas de MINIMARKET JULIACA</h2>
 
@@ -122,6 +165,9 @@ title: Inicio
 </section>
 
 
+<!-- =================================
+     CONTACTO
+================================= -->
 
 <section class="seccion-contacto" id="contacto">
 
@@ -141,36 +187,36 @@ title: Inicio
 
   <p>📱 WhatsApp: +51 974 293 013</p>
 
-  <a
-    class="boton-verde"
-    href="https://wa.me/51974293013"
-    target="_blank"
-    rel="noopener noreferrer">
+  <a class="boton-verde"
+     href="https://wa.me/51974293013"
+     target="_blank"
+     rel="noopener noreferrer">
     Escríbenos por WhatsApp
   </a>
 
-<h3>📍 Nuestra ubicación</h3>
+  <h3>📍 Nuestra ubicación</h3>
 
-<div class="mapa-ubicacion">
-  <iframe
-    src="https://maps.google.com/maps?q=Juliaca%2C%20Puno%2C%20Peru&output=embed"
-    width="100%"
-    height="350"
-    style="border:0;"
-    allowfullscreen=""
-    loading="lazy"
-    referrerpolicy="no-referrer-when-downgrade">
-  </iframe>
-</div>
+  <div class="mapa-ubicacion">
 
-<p>
-  <a
-    href="https://www.google.com/maps/search/?api=1&query=Juliaca%2C%20Puno%2C%20Peru"
-    target="_blank"
-    rel="noopener noreferrer">
-    Ver ubicación en Google Maps
-  </a>
-</p>
+    <iframe
+      src="https://maps.google.com/maps?q=Juliaca%2C%20Puno%2C%20Peru&output=embed"
+      width="100%"
+      height="350"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+  </div>
+
+  <p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Juliaca%2C%20Puno%2C%20Peru"
+       target="_blank"
+       rel="noopener noreferrer">
+      Ver ubicación en Google Maps
+    </a>
+  </p>
 
   <p>¡Gracias por confiar en nosotros!</p>
 

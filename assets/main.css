@@ -714,6 +714,87 @@ img {
         font-size: 14px;
     }
 }
+/* =====================================
+   BANNER PRINCIPAL
+===================================== */
+
+.banner-principal {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.60),
+            rgba(0, 0, 0, 0.60)
+        ),
+        url('/assets/images/bebidas.jpg');
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.banner-contenido {
+    max-width: 750px;
+}
+
+.banner-etiqueta {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c8f7d5;
+}
+
+.banner-contenido h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    color: white;
+}
+
+.banner-contenido h1 span {
+    color: #8de0a9;
+}
+
+.banner-contenido p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.boton-banner {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 28px;
+    background: #25D366;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.boton-banner:hover {
+    background: #128C7E;
+}
+
+@media screen and (max-width: 600px) {
+
+    .banner-principal {
+        min-height: 350px;
+        padding: 35px 15px;
+    }
+
+    .banner-contenido h1 {
+        font-size: 30px;
+    }
+
+    .banner-contenido p {
+        font-size: 15px;
+    }
+
+}
+
 
 
 
