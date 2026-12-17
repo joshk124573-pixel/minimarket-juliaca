@@ -609,5 +609,111 @@ section[id] {
     font-size: 12px;
     color: #777;
 }
+/* =====================================
+   DISEÑO RESPONSIVE
+   CELULARES, TABLETS Y COMPUTADORAS
+===================================== */
+
+/* Evitar desbordamientos */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* TABLETS */
+@media screen and (max-width: 900px) {
+
+    .menu-contenedor {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu-enlaces {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .productos-grid,
+    .ofertas-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .mapa-ubicacion {
+        max-width: 100%;
+    }
+}
+
+/* CELULARES */
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .menu-principal {
+        padding: 14px 10px;
+    }
+
+    .menu-logo {
+        font-size: 18px;
+    }
+
+    .menu-enlaces {
+        gap: 12px;
+    }
+
+    .menu-enlaces a {
+        font-size: 14px;
+    }
+
+    .productos-grid,
+    .ofertas-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .producto-card,
+    .oferta-card {
+        width: 100%;
+    }
+
+    .producto-card img,
+    .oferta-card img {
+        height: 180px;
+    }
+
+    .seccion-productos,
+    .seccion-ofertas {
+        padding: 30px 12px;
+    }
+
+    .seccion-productos h1,
+    .seccion-ofertas h2 {
+        font-size: 24px;
+    }
+
+    .pie-contenedor {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .mapa-ubicacion iframe {
+        height: 250px;
+    }
+
+    .boton-whatsapp {
+        right: 12px;
+        bottom: 12px;
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+}
+
 
 
