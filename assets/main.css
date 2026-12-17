@@ -858,6 +858,128 @@ img {
         grid-template-columns: 1fr;
     }
 }
+/* =====================================
+   CARRITO DE COMPRAS
+===================================== */
+
+.seccion-carrito {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    background: #f1f8f3;
+    border-radius: 15px;
+}
+
+.seccion-carrito h2 {
+    color: #176b3a;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.item-carrito {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: white;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.item-carrito strong {
+    color: #176b3a;
+}
+
+.item-carrito p {
+    margin: 0;
+    color: #555;
+}
+
+.item-carrito button {
+    border: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.item-carrito button:first-of-type,
+.item-carrito button:nth-of-type(2) {
+    background: #176b3a;
+    color: white;
+}
+
+.item-carrito button:last-of-type {
+    background: #e53935;
+    color: white;
+}
+
+#total-carrito {
+    text-align: right;
+    color: #176b3a;
+    font-size: 25px;
+    margin-top: 25px;
+}
+
+.acciones-carrito {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.boton-vaciar,
+.boton-pedido {
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.boton-vaciar {
+    background: #e53935;
+}
+
+.boton-pedido {
+    background: #25D366;
+}
+
+.boton-vaciar:hover {
+    background: #b71c1c;
+}
+
+.boton-pedido:hover {
+    background: #128C7E;
+}
+
+@media screen and (max-width: 600px) {
+    .item-carrito {
+        justify-content: center;
+        text-align: center;
+    }
+
+    #total-carrito {
+        text-align: center;
+    }
+
+    .acciones-carrito {
+        flex-direction: column;
+    }
+
+    .boton-vaciar,
+    .boton-pedido {
+        width: 100%;
+    }
+}
+
 
 
 
