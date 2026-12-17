@@ -3,6 +3,10 @@ layout: default
 title: Inicio
 ---
 
+<div style="background: linear-gradient(90deg, #b91c1c, #15803d); color: #ffffff; text-align: center; padding: 12px 20px; border-radius: 8px; margin: 15px 0; font-weight: bold; font-family: sans-serif; box-shadow: 0 2px 6px rgba(0,0,0,0.15);">
+  🎄 ¡Feliz Navidad! de parte del equipo de IT !Royer, Klysman, Cristian, Josec!🎅
+</div>
+
 <!-- =================================
      BANNER PRINCIPAL
 ================================= -->
