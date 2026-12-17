@@ -223,3 +223,47 @@ title: Inicio
   <small>Dirección y horario ficticios para demostración.</small>
 
 </section>
+
+<!-- =================================
+     REDES SOCIALES
+================================= -->
+
+<section class="seccion-redes" id="redes">
+
+  <h2>📱 Síguenos y contáctanos</h2>
+
+  <p>
+    Estamos disponibles para atender tus consultas
+    y ayudarte a encontrar tus productos favoritos.
+  </p>
+
+  <div class="redes-grid">
+
+    <a href="https://wa.me/51974293013"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="red-social whatsapp">
+      <span>💬</span>
+      WhatsApp
+    </a>
+
+    <a href="https://www.facebook.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="red-social facebook">
+      <span>📘</span>
+      Facebook
+    </a>
+
+    <a href="https://www.instagram.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="red-social instagram">
+      <span>📸</span>
+      Instagram
+    </a>
+
+  </div>
+
+</section>
+

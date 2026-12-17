@@ -794,6 +794,71 @@ img {
     }
 
 }
+/* =====================================
+   REDES SOCIALES
+===================================== */
+
+.seccion-redes {
+    padding: 50px 20px;
+    text-align: center;
+    background: #f1f8f3;
+}
+
+.seccion-redes h2 {
+    color: #176b3a;
+    font-size: 28px;
+}
+
+.seccion-redes p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.redes-grid {
+    max-width: 750px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.red-social {
+    padding: 20px;
+    border-radius: 12px;
+    color: white !important;
+    text-decoration: none !important;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.red-social span {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.red-social:hover {
+    transform: translateY(-5px);
+}
+
+.whatsapp {
+    background: #25D366;
+}
+
+.facebook {
+    background: #1877F2;
+}
+
+.instagram {
+    background: #C13584;
+}
+
+@media screen and (max-width: 600px) {
+    .redes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 
 
 
