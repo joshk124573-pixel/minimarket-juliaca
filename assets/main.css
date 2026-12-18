@@ -967,6 +967,57 @@ a {
 section[id] {
     scroll-margin-top: 85px;
 }
+/* =================================
+   BANNER NAVIDEÑO DEL EQUIPO IT
+================================= */
+
+.banner-navidad {
+    background: linear-gradient(135deg, #8b0000, #c62828, #14532d);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 15px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.20);
+}
+
+.contenido-navidad {
+    max-width: 900px;
+    margin: auto;
+}
+
+.banner-navidad h2 {
+    color: #ffd700;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.banner-navidad p {
+    color: #ffffff;
+    font-size: 19px;
+    margin: 8px;
+}
+
+.banner-navidad h3 {
+    color: #ffffff;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.decoracion-navidad {
+    font-size: 27px;
+}
+
+@media (max-width: 600px) {
+    .banner-navidad h2 {
+        font-size: 28px;
+    }
+
+    .banner-navidad h3 {
+        font-size: 17px;
+    }
+}
 
 
 
