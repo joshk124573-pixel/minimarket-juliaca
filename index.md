@@ -3,9 +3,31 @@ layout: default
 title: Inicio
 ---
 
-<div style="background: linear-gradient(90deg, #b91c1c, #15803d); color: #ffffff; text-align: center; padding: 12px 20px; border-radius: 8px; margin: 15px 0; font-weight: bold; font-family: sans-serif; box-shadow: 0 2px 6px rgba(0,0,0,0.15);">
-  🎄 ¡Feliz Navidad! de parte del equipo de IT !Royer, Klysman, Cristian, Josec!🎅
-</div>
+<!-- =================================
+     BANNER NAVIDEÑO DEL EQUIPO IT
+================================= -->
+
+<section class="banner-navidad">
+  <div class="contenido-navidad">
+
+    <span class="decoracion-navidad">🎄 ✨ 🎅 ✨ 🎄</span>
+
+    <h2>¡FELIZ NAVIDAD!</h2>
+
+    <p>De parte del equipo de IT</p>
+
+    <h3>Royer · Klysman · Cristian · Josec</h3>
+
+    <p>
+      Les deseamos una Navidad llena de amor,
+      paz, alegría y felicidad.
+    </p>
+
+    <span class="decoracion-navidad">🎁 ⭐ 🎁</span>
+
+  </div>
+</section>
+
 
 <!-- =================================
      BANNER PRINCIPAL
@@ -228,6 +250,7 @@ title: Inicio
 
 </section>
 
+
 <!-- =================================
      REDES SOCIALES
 ================================= -->
@@ -270,4 +293,3 @@ title: Inicio
   </div>
 
 </section>
-
